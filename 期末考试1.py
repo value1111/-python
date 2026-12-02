@@ -1,0 +1,5 @@
+scores=list(map(float,input().split()))
+eve_scores=sum(scores)/len(scores)
+max_score=max(scores)
+min_score=min(scores)
+print(f'{eve_scores:.2f},{max_score},{min_score}')
